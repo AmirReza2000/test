@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+		<PropertyGroup>
+				<TargetFramework>net9.0</TargetFramework>
+				<ImplicitUsings>enable</ImplicitUsings>
+				<Nullable>enable</Nullable>
+		</PropertyGroup>
+
+		<ItemGroup>
+				<PackageReference Include="Zamin.Core.RequestResponse" Version="9.0.0" />
+				<PackageReference Include="Zamin.Extensions.Translations.Abstractions" Version="9.0.0" />
+		</ItemGroup>
+
+		<ItemGroup>
+		  <ProjectReference Include="..\Domain\testi.Core.Domain.csproj" />
+		  <ProjectReference Include="..\Resources\testi.Core.Resources.csproj" />
+		</ItemGroup>
+
+		<ItemGroup>
+		  <Folder Include="Users\Queries\GetByPhoneNumber\" />
+		</ItemGroup>
+
+</Project>

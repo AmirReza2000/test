@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+		<PropertyGroup>
+				<TargetFramework>net9.0</TargetFramework>
+				<ImplicitUsings>enable</ImplicitUsings>
+				<Nullable>enable</Nullable>
+		</PropertyGroup>
+
+		<ItemGroup>
+				<PackageReference Include="IdentityModel" Version="7.0.0" />
+				<PackageReference Include="Kavenegar" Version="1.2.5" />
+				<PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="9.0.8" />
+				<PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.14.0" />
+				<PackageReference Include="Zamin.Core.ApplicationServices" Version="9.0.0" />
+				<PackageReference Include="Zamin.Core.Domain.Toolkits" Version="9.0.0" />
+				<PackageReference Include="Zarinpal" Version="3.0.1" />
+		</ItemGroup>
+
+		<ItemGroup>
+		  <ProjectReference Include="..\Contracts\testi.Core.Contracts.csproj" />
+		  <ProjectReference Include="..\Domain\testi.Core.Domain.csproj" />
+		</ItemGroup>
+
+		<ItemGroup>
+		  <Folder Include="Users\Commands\Login\" />
+		</ItemGroup>
+
+</Project>
